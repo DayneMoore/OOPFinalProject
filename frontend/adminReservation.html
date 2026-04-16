@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin – Reservations</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="nav.js" defer></script>
+  <script src="filter.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Admin Panel</h1>
+    <nav>
+      <a href="admin.html">Rooms</a>
+      <a href="adminReservation.html">Reservations</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <main style="max-width:1000px;">
+    <div class="stats-row">
+      <div class="stat">
+        <h3>Total</h3>
+        <p>9</p>
+      </div>
+      <div class="stat">
+        <h3>Active</h3>
+        <p>4</p>
+      </div>
+      <div class="stat">
+        <h3>Upcoming</h3>
+        <p>2</p>
+      </div>
+      <div class="stat">
+        <h3>Completed</h3>
+        <p>3</p>
+      </div>
+    </div>
+
+    <div class="reservations-box">
+      <div class="res-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h2>All Reservations</h2>
+        <select id="statusFilter" style="padding: 5px 10px; border: 1px solid #000;">
+          <option value="all">All statuses ▾</option>
+          <option value="Active">Active</option>
+          <option value="Upcoming">Upcoming</option>
+          <option value="Completed">Completed</option>
+          <option value="Cancelled">Cancelled</option>
+        </select>
+      </div>
+
+      <table id="reservationsTable">
+        <thead>
+          <tr>
+            <th>Guest</th>
+            <th>Room</th>
+            <th>Check-in</th>
+            <th>Check-out</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-status="Active">
+            <td>Dayne Moore</td>
+            <td>204</td>
+            <td>Apr 1</td>
+            <td>Apr 5</td>
+            <td>Active</td>
+            <td><button class="btn-sm">Edit</button> <button class="btn-sm">Cancel</button></td>
+          </tr>
+          <tr data-status="Upcoming">
+            <td>Dayne Moore</td>
+            <td>205</td>
+            <td>Apr 20</td>
+            <td>Apr 23</td>
+            <td>Upcoming</td>
+            <td><button class="btn-sm">Edit</button> <button class="btn-sm">Cancel</button></td>
+          </tr>
+          <tr data-status="Completed">
+            <td>Jane Smith</td>
+            <td>101</td>
+            <td>Mar 1</td>
+            <td>Mar 7</td>
+            <td>Completed</td>
+            <td><button class="btn-sm">Edit</button></td>
+          </tr>
+          <tr data-status="Cancelled">
+            <td>John Doe</td>
+            <td>102</td>
+            <td>Feb 10</td>
+            <td>Feb 12</td>
+            <td>Cancelled</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

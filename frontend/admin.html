@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin – Room Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <h1>Admin Panel</h1>
+  <nav>
+    <a href="admin.html">Rooms</a>
+    <a href="adminReservation.html">Reservations</a>
+    <a href="index.html">Logout</a> </nav>
+</header>
+
+  <main>
+    <section>
+      <div class="add-box">
+        <h2>Add new room</h2>
+        <div class="add-row">
+          <div class="add-field">
+            <label for="roomNumber">Room number</label>
+            <input type="text" id="roomNumber" placeholder="e.g. 205" style="width:110px;" />
+          </div>
+          <div class="add-field">
+            <label for="roomType">Type</label>
+            <select id="roomType">
+              <option value="">Dropdown ▾</option>
+              <option value="single">Single</option>
+              <option value="double">Double</option>
+              <option value="suite">Suite</option>
+            </select>
+          </div>
+          <div class="add-field">
+            <label for="roomPrice">Price / night ($)</label>
+            <input type="number" id="roomPrice" placeholder="e.g. 120" style="width:120px;" />
+          </div>
+          <button class="btn">Add room</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="all-rooms-box">
+        <h2>All rooms</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Room no.</th>
+              <th>Type</th>
+              <th>Price</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>101</td>
+              <td>Single</td>
+              <td>$80</td>
+              <td>Available</td>
+              <td>
+                <button class="btn-sm">Edit</button>
+                <button class="btn-sm">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>204</td>
+              <td>Double</td>
+              <td>$150</td>
+              <td>Occupied</td>
+              <td>
+                <button class="btn-sm">Edit</button>
+                <button class="btn-sm">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>205</td>
+              <td>Suite</td>
+              <td>$220</td>
+              <td>Available</td>
+              <td>
+                <button class="btn-sm">Edit</button>
+                <button class="btn-sm">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Bookings – Hotel Reservations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Hotel Reservations</h1>
+    <nav>
+      <a href="rooms.html">Browse rooms</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="stats-row">
+      <div class="stat">
+        <h3>Total bookings</h3>
+        <p>2</p>
+      </div>
+      <div class="stat">
+        <h3>Active now</h3>
+        <p>1</p>
+      </div>
+      <div class="stat">
+        <h3>Upcoming</h3>
+        <p>0</p>
+      </div>
+    </div>
+
+    <div class="reservations-box">
+      <h2>My reservations</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Room</th>
+            <th>Type</th>
+            <th>Check-in</th>
+            <th>Check-out</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>204</td>
+            <td>Double</td>
+            <td>Apr 1, 2026</td>
+            <td>Apr 5, 2026</td>
+            <td class="status-active">Active</td>
+            <td><button class="btn-cancel">Cancel</button></td>
+          </tr>
+          <tr>
+            <td>205</td>
+            <td>Suite</td>
+            <td>Apr 20, 2026</td>
+            <td>Apr 23, 2026</td>
+            <td class="status-upcoming">Upcoming</td>
+            <td><button class="btn-cancel">Cancel</button></td>
+          </tr>
+          <tr>
+            <td>101</td>
+            <td>Single</td>
+            <td>Mar 1, 2026</td>
+            <td>Mar 7, 2026</td>
+            <td class="status-completed">Completed</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>
